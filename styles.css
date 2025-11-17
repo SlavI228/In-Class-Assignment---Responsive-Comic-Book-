@@ -1,0 +1,100 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face,serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+@media screen and (max-width: 480px) {
+
+    img {
+        display: flex;
+        margin-left: auto;
+        margin-right: auto;
+        
+    }
+
+    #sheet {
+        display: column;
+    }
+
+    h1 {
+        display: flex;
+        justify-content: center;
+        background: rgb(243, 170, 111);
+    }
+
+    p {
+        justify-content: flex-start;
+    }
+}
+
+@media screen and (min-width: 960px) {
+    h1 {
+        display: flex;
+        justify-content: flex-start;
+        background: white;
+    }
+}
+
+@media screen and (min-width: 1260px) {
+    h1 {
+
+        background: white;
+    }
+
+    #sheet {
+
+        background: darkred;
+    }
+
+    #sheet h1 {
+        background: darkred;
+        color: white;
+    }
+
+    img {
+        display: flex;
+        margin-left: auto;
+        margin-right: auto;
+        
+    }
+
+    .panel #size1 {
+        display: flex;
+    }
+
+    .panel #size2 {
+        display: flex;
+    }
+
+    .panel #size3 {
+        display: flex;
+    }
+
+    p {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+    }
+}   
+footer {
+    font-weight: bold;
+    text-align: center;
+}
